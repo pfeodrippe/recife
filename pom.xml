@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>pfeodrippe</groupId>
   <artifactId>recife</artifactId>
-  <version>0.22.0</version>
+  <version>0.23.0</version>
   <name>recife</name>
   <description/>
   <url>https://github.com/pfeodrippe/recife</url>
@@ -100,7 +100,7 @@
     <dependency>
       <groupId>pfeodrippe</groupId>
       <artifactId>tla-edn</artifactId>
-      <version>0.32.0</version>
+      <version>0.33.0</version>
     </dependency>
     <dependency>
       <groupId>medley</groupId>
